@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.*
+
+# Go binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build output
+/bin/
+/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
